@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 const sections = [
-  ["Who we are", "Auric Performance provides physical performance coaching, programming and exercise rehabilitation. The data controller is Auric Performance, 25 Station Road, Hatch Beauchamp, Taunton, TA3 6SQ. You can contact us at info@auricperformance.co.uk."],
+  ["Who we are", "Auric Performance provides physical performance coaching, programming and exercise rehabilitation. The data controller is Auric Performance, 25 Station Road, Hatch Beauchamp, Taunton, TA3 6SQ. We are registered with the Information Commissioner’s Office (registration number ZC313200). You can contact us at info@auricperformance.co.uk."],
   ["Information we collect", "We may collect your name, contact details, enquiry information, training goals, coaching records, communications, payment status and technical information about use of this website. Where relevant to safe coaching or rehabilitation, you may choose to provide health, injury and performance information."],
   ["How we use your information", "We use information to respond to enquiries, assess service suitability, deliver and review coaching, manage appointments and payments, provide training-platform access, maintain security, improve our services, comply with legal obligations and send marketing where permitted."],
   ["Our lawful bases", "Depending on the purpose, we may process information to take steps before entering a contract, perform a contract, meet a legal obligation, pursue a legitimate interest or act with your consent. Health information may be special-category data and will only be used where relevant and with an appropriate legal condition, normally explicit consent where required."],

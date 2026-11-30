@@ -45,8 +45,7 @@ export default function ClubPrivacyNotice() {
               <a href="mailto:alex@auricperformance.co.uk">alex@auricperformance.co.uk</a>
             </li>
             <li>
-              ICO registration: we have applied to register with the Information Commissioner&rsquo;s Office and will add
-              our registration number here once it is issued.
+              ICO registration number: <strong>ZC313200</strong>
             </li>
           </ul>
           <p>
